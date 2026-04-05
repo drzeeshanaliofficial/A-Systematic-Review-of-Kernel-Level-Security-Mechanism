@@ -1,0 +1,36 @@
+Included studies used in the final qualitative synthesis (S1-S30)
+Format: StudyID<TAB>Year<TAB>Title<TAB>URL
+
+S1	2013	Security Enhanced (SE) Android: Bringing Flexible MAC to Android	https://www.ndss-symposium.org/ndss2013/ndss-2013-programme/security-enhanced-se-android-bringing-flexible-mac-android/
+S2	2022	Enabling attribute-based access control in Linux kernel	https://doi.org/10.1145/3488932.3527293
+S3	2022	Adelie: continuous address space layout re-randomization for Linux drivers	https://doi.org/10.1145/3503222.3507779
+S4	2014	Shielding Applications from an Untrusted Cloud with Haven	https://www.usenix.org/conference/osdi14/technical-sessions/presentation/baumann
+S5	2020	Meltdown: Reading kernel memory from user space	https://doi.org/10.1145/3357033
+S6	2017	kAFL: Hardware-Assisted Feedback Fuzzing for OS Kernels	https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/schumilo
+S7	2021	Healer: Relation learning guided kernel fuzzing	https://doi.org/10.1145/3477132.3483547
+S8	2020	KASLR-MT: Kernel address space layout randomization for multi-tenant cloud systems	https://doi.org/10.1016/j.jpdc.2019.11.008
+S9	2010	HyperSafe: A Lightweight Approach to Provide Lifetime Hypervisor Control-Flow Integrity	https://doi.org/10.1109/sp.2010.30
+S10	2018	K-Miner: Uncovering Memory Corruption in Linux	https://doi.org/10.14722/ndss.2018.23326
+S11	2020	RIPTE: runtime integrity protection based on trusted execution for IoT device	https://doi.org/10.1155/2020/8957641
+S12	2022	Kernel-Based Container File Access Control Architecture to Protect Important Application Information	https://doi.org/10.3390/electronics12010052
+S13	2023	Improving monolithic kernel security and robustness through intra-kernel sandboxing	https://doi.org/10.1016/j.cose.2023.103104
+S14	2024	Vulnerability detection through machine learning-based fuzzing: A systematic review	https://doi.org/10.1016/j.cose.2024.103903
+S15	2020	Temporal System Call Specialization for Attack Surface Reduction	https://www.usenix.org/conference/usenixsecurity20/presentation/ghavamnia
+S16	2018	MoonShine: Optimizing OS Fuzzer Seed Selection with Trace Distillation	https://www.usenix.org/conference/usenixsecurity18/presentation/pailoor
+S17	2014	Virtual Ghost: Protecting Applications from Hostile Operating Systems	https://doi.org/10.1145/2644865.2541986
+S18	2014	ret2dir: Rethinking Kernel Isolation	https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/kemerlis
+S19	2016	UniSan: Proactive Kernel Memory Initialization to Eliminate Data Leakages	https://doi.org/10.1145/2976749.2978366
+S20	2011	Practical Protection of Kernel Integrity for Commodity OS from Untrusted Extensions	https://www.ndss-symposium.org/ndss2011/practical-protection-of-kernel-integrity-for-commodity-os-from-untrusted-extensions/
+S21	2024	A little goes a long way: Tuning configuration selection for continuous kernel fuzzing	https://doi.org/10.1109/ICSE55347.2025.00042
+S22	2013	SoK: Eternal War in Memory	https://doi.org/10.1109/sp.2013.13
+S23	2018	KASR: a reliable and practical approach to attack surface reduction of commodity OS kernels	https://doi.org/10.1007/978-3-030-00470-5_32
+S24	2014	Enforcing Forward-Edge Control-Flow Integrity in GCC & LLVM	https://www.usenix.org/conference/usenixsecurity14/technical-sessions/presentation/tice
+S25	2010	TrustVisor: Efficient TCB Reduction and Attestation	https://doi.org/10.1109/sp.2010.17
+S26	2014	Hypervision Across Worlds: Real-Time Kernel Protection from the ARM TrustZone Secure World	https://doi.org/10.1145/2660267.2660350
+S27	2012	A survey of security research for operating systems	https://doi.org/10.1007/978-3-642-33469-6_35
+S28	2015	Nested Kernel: An Operating System Architecture for Intra-Kernel Privilege Separation	https://doi.org/10.1145/2775054.2694386
+S29	2020	SoK: Understanding the Prevailing Security Vulnerabilities in TrustZone-Assisted TEE Systems	https://doi.org/10.1109/sp40000.2020.00061
+S30	2016	SCONE: Secure Linux Containers with Intel SGX	https://www.usenix.org/conference/osdi16/technical-sessions/presentation/arnautov
+
+Note
+S21 follows the manuscript's study identifier and bibliography year, while the DOI landing page currently resolves to an ICSE record indexed as 2025.

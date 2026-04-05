@@ -1,0 +1,56 @@
+Search-rerun candidate records derived from the manuscript search strings
+Format: CandidateID<TAB>Year<TAB>Title<TAB>Venue<TAB>ReconstructedQuery<TAB>URL
+
+Important note
+This file is a rerun-oriented reproducibility aid. It was generated from the search-string blocks reported in the manuscript, constrained to the 2010-2024 window, and de-duplicated against the final S1-S30 included corpus. It should not be interpreted as a verbatim historical export of every original exclusion event.
+
+C01	2020	Virtual Wall: Filtering Rootkit Attacks To Protect Linux Kernel Functions	IEEE Transactions on Computers	kernel rootkit detection	https://doi.org/10.1109/tc.2020.3022023
+C02	2016	Combating Kernel Rootkits on Linux Version 2.6 (Analysis of Rootkit Prevention, Detection and Correction)	International Journal of Applied Information Systems	kernel rootkit detection	https://doi.org/10.5120/ijais2016451540
+C03	2012	Covert Android Rootkit Detection: Evaluating Linux Kernel Level Rootkits on the Android Operating System		kernel rootkit detection	https://apps.dtic.mil/dtic/tr/fulltext/u2/a563041.pdf
+C04	2019	TKRD: Trusted kernel rootkit detection for cybersecurity of VMs based on machine learning and memory forensic analysis	Mathematical Biosciences & Engineering	kernel rootkit detection	https://doi.org/10.3934/mbe.2019132
+C05	2011	Anti-rootkit Technology of Kernel Integrity Detection and Restoration		kernel rootkit detection	https://doi.org/10.1109/ncis.2011.62
+C06	2022	Abusing Trust: Mobile Kernel Subversion via TrustZone Rootkits		trustzone kernel protection	https://doi.org/10.1109/spw54247.2022.9833891
+C07	2024	Condo: Enhancing Container Isolation Through Kernel Permission Data Protection	IEEE Transactions on Information Forensics and Security	container kernel security isolation	https://doi.org/10.1109/tifs.2024.3411915
+C08	2024	Kernel rootkit detection multi class on deep learning techniques	Bulletin of Electrical Engineering and Informatics	kernel rootkit detection	http://doi.org/10.11591/eei.v13i3.6802
+C09	2023	Advance Kernel Rootkit Detection: Survey		kernel rootkit detection	http://dx.doi.org/10.1109/iciccs56967.2023.10142360
+C10	2023	Volatile Kernel Rootkit hidden process detection in cloud computing	Journal of Cloud Computing Advances Systems and Applications	kernel rootkit detection	https://doi.org/10.1186/s13677-023-00549-w
+C11	2022	Kernel Rootkit Secret Detection in Cloud Computing	2022 1st International Conference on Computational Science and Technology (ICCST)	kernel rootkit detection	http://dx.doi.org/10.1109/iccst55948.2022.10040354
+C12	2021	Characteristic Features of the Kernel-level Rootkit for Learning-based Detection Model Training	Electronic Imaging	kernel rootkit detection	https://doi.org/10.2352/issn.2470-1173.2021.3.mobmu-034
+C13	2020	Study of Security Flaws in the Linux Kernel by Fuzzing	2020 International Multi-Conference on Industrial Engineering and Modern Technologies (FarEastCon)	linux kernel fuzzing security	https://doi.org/10.1109/fareastcon50210.2020.9271516
+C14	2019	A Kernel Rootkit Detection Approach Based on Virtualization and Machine Learning	IEEE Access	kernel rootkit detection	https://doi.org/10.1109/access.2019.2928060
+C15	2019	Nonvolatile kernel rootkit detection using cross-view clean boot in cloud computing	Concurrency and Computation Practice and Experience	kernel rootkit detection	https://doi.org/10.1002/cpe.5239
+C16	2017	Kernel Rootkits Detection Method by Monitoring Branches Using Hardware Features	IEICE Transactions on Information and Systems	kernel rootkit detection	https://doi.org/10.1587/transinf.2016inl0003
+C17	2017	On the Detection of Kernel-Level Rootkits Using Hardware Performance Counters		kernel rootkit detection	https://doi.org/10.1145/3052973.3052999
+C18	2016	KRGuard: Kernel Rootkits Detection Method by Monitoring Branches Using Hardware Features		kernel rootkit detection	https://doi.org/10.1109/icissec.2016.7885860
+C19	2015	Detection of Malware and Kernel-Level Rootkits in Cloud Computing Environments		kernel rootkit detection	https://doi.org/10.1109/cscloud.2015.54
+C20	2015	JoKER: Trusted Detection of Kernel Rootkits in Android Devices via JTAG Interface	2015 IEEE Trustcom/BigDataSE/ISPA	kernel vulnerability detection	https://doi.org/10.1109/trustcom.2015.358
+C21	2015	Proposal of Kernel Rootkits Detection Method by Monitoring Branches Using Hardware Features		kernel rootkit detection	https://doi.org/10.1109/iiai-aai.2015.243
+C22	2014	Back to Static Analysis for Kernel-Level Rootkit Detection	IEEE Transactions on Information Forensics and Security	kernel rootkit detection	https://doi.org/10.1109/tifs.2014.2337256
+C23	2014	KLrtD: Kernel level rootkit detection		kernel rootkit detection	https://doi.org/10.1109/iraniancee.2014.6999692
+C24	2013	CPU transparent protection of OS kernel and hypervisor integrity with programmable DRAM		kernel integrity protection hypervisor	https://doi.org/10.1145/2485922.2485956
+C25	2013	Rootkit detection on virtual machines through deep information extraction at hypervisor-level		kernel rootkit detection	https://doi.org/10.1109/cns.2013.6682767
+C26	2011	Malware Detection and Kernel Rootkit Prevention in Cloud Computing Environments		kernel rootkit detection	https://doi.org/10.1109/pdp.2011.45
+C27	2011	Proactive Detection of Kernel-Mode Rootkits		kernel rootkit detection	https://doi.org/10.1109/ares.2011.78
+C28	2024	CountDown: Refcount-guided Fuzzing for Exposing Temporal Memory Errors in Linux Kernel		linux kernel fuzzing security	https://doi.org/10.1145/3658644.3690320
+C29	2024	SyzGen++: Dependency Inference for Augmenting Kernel Driver Fuzzing		linux kernel fuzzing security	https://doi.org/10.1109/sp54263.2024.00269
+C30	2024	vKernel: Enhancing Container Isolation via Private Code and Data	IEEE Transactions on Computers	container kernel security isolation	https://doi.org/10.1109/tc.2024.3383988
+C31	2023	No Grammar, No Problem: Towards Fuzzing the Linux Kernel without System-Call Descriptions		linux kernel fuzzing security	https://doi.org/10.14722/ndss.2023.24688
+C32	2022	Detecting Kernel Rootkits in a Virtualized Infrastructure with Low-Level Architectural Features		kernel rootkit detection	http://dx.doi.org/10.1109/icece56287.2022.10048623
+C33	2022	GREBE: Unveiling Exploitation Potential for Linux Kernel Bugs	2022 IEEE Symposium on Security and Privacy (SP)	linux kernel fuzzing security	https://doi.org/10.1109/sp46214.2022.9833683
+C34	2022	PrIntFuzz: fuzzing Linux drivers via automated virtual device simulation		linux kernel fuzzing security	https://doi.org/10.1145/3533767.3534226
+C35	2020	Agamotto: Accelerating kernel driver fuzzing with lightweight virtual machine checkpoints	eScholarship (California Digital Library)	linux kernel fuzzing security	https://escholarship.org/uc/item/0s14j739
+C36	2020	Automated Bug Detection and Replay for COTS Linux Kernel Modules with Concolic Execution		linux kernel fuzzing security	https://doi.org/10.1109/saner48275.2020.9054797
+C37	2020	HFL: Hybrid Fuzzing on the Linux Kernel		linux kernel fuzzing security	https://doi.org/10.14722/ndss.2020.24018
+C38	2020	KIMS: Kernel Integrity Measuring System based on TrustZone		trustzone kernel protection	https://doi.org/10.1109/bigcom51056.2020.00022
+C39	2019	Industry practice of coverage-guided enterprise Linux kernel fuzzing		kernel vulnerability detection	https://doi.org/10.1145/3338906.3340460
+C40	2018	A Measurement Study on Linux Container Security		kernel integrity protection hypervisor	https://doi.org/10.1145/3274694.3274720
+C41	2017	HACS: A Hypervisor-Based Access Control Strategy to Protect Security-Critical Kernel Data	DEStech Transactions on Computer Science and Engineering	kernel rootkit detection	https://doi.org/10.12783/dtcse/cst2017/12516
+C42	2016	A Linux rootkit improvement based on inline hook		kernel rootkit detection	https://doi.org/10.2991/ameii-16.2016.155
+C43	2015	Reusing Hardware Performance Counters to Detect and Identify Kernel Control-Flow Modifying Rootkits	IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems	kernel rootkit detection	https://doi.org/10.1109/tcad.2015.2474374
+C44	2011	An online cross view difference and behavior based kernel rootkit detector	ACM SIGSOFT Software Engineering Notes	kernel rootkit detection	https://doi.org/10.1145/1988997.1989022
+C45	2010	Detecting Kernel-Level Rootkits Using Data Structure Invariants	IEEE Transactions on Dependable and Secure Computing	kernel rootkit detection	https://doi.org/10.1109/tdsc.2010.38
+C46	2010	Exploring Rootkit Detectors' Vulnerabilities Using a New Windows Hidden Driver Based Rootkit		kernel rootkit detection	https://doi.org/10.1109/socialcom.2010.127
+C47	2010	Research on Stealth Technology of Windows Kernel-level Rootkits		kernel rootkit detection	https://en.cnki.com.cn/Article_en/CJFDTOTAL-JSJA201004014.htm
+C48	2024	Container runtime security detection and prevention techniques	World Journal of Advanced Research and Reviews	container kernel security isolation	https://doi.org/10.30574/wjarr.2024.24.3.4003
+C49	2022	Container Performance and Vulnerability Management for Container Security Using Docker Engine	Security and Communication Networks	container kernel security isolation	https://doi.org/10.1155/2022/6819002
+C50	2021	Rootkit Detection on Embedded IoT Devices	Acta Cybernetica	kernel rootkit detection	https://doi.org/10.14232/actacyb.288834
